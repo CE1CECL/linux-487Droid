@@ -38,7 +38,7 @@
 #include "typedef.h"
 #include "CInt10.h"
 
-#define     RDCFB_DEBUG             1
+#define     RDCFB_DEBUG             0
 
 #if RDCFB_DEBUG
     #define PRINTK(fmt, args...)    printk(fmt, ##args)
