@@ -21,7 +21,7 @@
 
 
 
-#define     CBIOS_DEBUG             1
+#define     CBIOS_DEBUG             0
 
 #if CBIOS_DEBUG
     #define PRINTK(fmt, args...)    printk(fmt, ##args)
